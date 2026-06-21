@@ -1,0 +1,6 @@
+{
+  "name": "余音千载",
+  "description": "沉浸式中国传统文化琵琶互动与《琵琶行》意境绘馆网站，支持琴弦物理震动合成、3D绢纸书卷及水墨长河诗歌连线。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
